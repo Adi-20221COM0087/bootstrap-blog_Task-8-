@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Getting Started with Bootstrap 5 - TechBlog">
+    <title>Getting Started with Bootstrap 5 - TechBlog</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+<!-- Custom CSS -->
+    <link href="../css/style.css" rel="stylesheet">
+    
+    <!-- ADD THIS INLINE STYLE HERE -->
+    <style>
+        footer {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+        }
+        footer, footer *, footer p, footer h5, footer a, footer span {
+            color: white !important;
+        }
+    </style>
+    
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-journal-richtext me-2"></i>TechBlog
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../index.html#posts">Posts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Post Content -->
+    <article class="blog-post-page py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <!-- Post Header -->
+                    <header class="mb-4">
+                        <span class="badge bg-primary mb-3">Web Development</span>
+                        <h1 class="display-4 fw-bold mb-3">Getting Started with Bootstrap 5</h1>
+                        
+                        <div class="d-flex align-items-center mb-3 flex-wrap gap-3">
+                            <div class="d-flex align-items-center">
+                                <div class="avatar me-2">JD</div>
+                                <div>
+                                    <strong>John Doe</strong>
+                                    <div class="text-muted small">Web Developer</div>
+                                </div>
+                            </div>
+                            <span class="text-muted">
+                                <i class="bi bi-calendar3"></i> November 20, 2025
+                            </span>
+                            <span class="text-muted">
+                                <i class="bi bi-clock"></i> 5 min read
+                            </span>
+                            <span class="text-muted">
+                                <i class="bi bi-eye"></i> 1,234 views
+                            </span>
+                        </div>
+
+                        <!-- Social Share -->
+                        <div class="d-flex gap-2 mb-4">
+                            <button class="btn btn-sm btn-outline-primary share-btn" data-platform="twitter">
+                                <i class="bi bi-twitter"></i> Share
+                            </button>
+                            <button class="btn btn-sm btn-outline-primary share-btn" data-platform="facebook">
+                                <i class="bi bi-facebook"></i> Share
+                            </button>
+                            <button class="btn btn-sm btn-outline-primary share-btn" data-platform="linkedin">
+                                <i class="bi bi-linkedin"></i> Share
+                            </button>
+                            <button class="btn btn-sm btn-outline-secondary" id="copyLinkBtn">
+                                <i class="bi bi-link-45deg"></i> Copy Link
+                            </button>
+                        </div>
+                    </header>
+
+                    <!-- Featured Image -->
+                    <img src="https://picsum.photos/800/400?random=1" alt="Bootstrap 5" class="img-fluid rounded mb-4 shadow">
+
+                    <!-- Post Content -->
+                    <div class="post-content">
+                        <p class="lead">Bootstrap 5 is the latest major version of the world's most popular front-end framework. It brings many exciting new features and improvements that make building responsive websites easier than ever.</p>
+
+                        <h2 class="mt-4 mb-3">What's New in Bootstrap 5?</h2>
+                        <p>Bootstrap 5 introduces several significant changes and new features that developers should know about. The most notable change is the removal of jQuery as a dependency, making Bootstrap lighter and faster.</p>
+
+                        <ul class="my-3">
+                            <li><strong>No jQuery dependency</strong> - Pure JavaScript implementation</li>
+                            <li><strong>Enhanced grid system</strong> - More flexible and powerful</li>
+                            <li><strong>Custom CSS properties</strong> - Better customization options</li>
+                            <li><strong>Improved documentation</strong> - Clearer examples and guides</li>
+                            <li><strong>New utilities</strong> - More spacing and display options</li>
+                        </ul>
+
+                        <h2 class="mt-4 mb-3">Getting Started</h2>
+                        <p>Getting started with Bootstrap 5 is incredibly easy. You can include it in your project via CDN or install it using npm or yarn.</p>
+
+                        <div class="bg-light p-4 rounded my-3">
+                            <h5>CDN Installation</h5>
+                            <pre class="mb-0"><code>&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"&gt;</code></pre>
+                        </div>
+
+                        <h2 class="mt-4 mb-3">Key Features</h2>
+                        <p>Bootstrap 5 comes packed with features that make web development faster and more efficient:</p>
+
+                        <div class="row g-3 my-4">
+                            <div class="col-md-6">
+                                <div class="card h-100 border-primary">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><i class="bi bi-grid-3x3-gap text-primary"></i> Responsive Grid</h5>
+                                        <p class="card-text">A powerful 12-column grid system that adapts to all screen sizes.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card h-100 border-success">
+                                    <div class="card-body">
+                                        <h5 class="card-title"><i class="bi bi-palette text-success"></i> Custom Styling</h5>
+                                        <p class="card-text">Extensive customization with Sass variables and CSS custom properties.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <blockquote class="blockquote border-start border-5 border-primary ps-4 py-2 my-4">
+                            <p class="mb-0">"Bootstrap 5 has transformed the way we build responsive websites. It's faster, lighter, and more powerful than ever before."</p>
+                        </blockquote>
+
+                        <h2 class="mt-4 mb-3">Conclusion</h2>
+                        <p>Bootstrap 5 represents a significant step forward in front-end development. Whether you're building a simple landing page or a complex web application, Bootstrap 5 provides the tools and components you need to succeed.</p>
+
+                        <p>Start exploring Bootstrap 5 today and discover how it can streamline your development workflow!</p>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="mt-4 pt-4 border-top">
+                        <strong class="d-block mb-2">Tags:</strong>
+                        <span class="badge bg-light text-dark me-2">Bootstrap</span>
+                        <span class="badge bg-light text-dark me-2">Web Development</span>
+                        <span class="badge bg-light text-dark me-2">CSS</span>
+                        <span class="badge bg-light text-dark me-2">Responsive Design</span>
+                        <span class="badge bg-light text-dark">Frontend</span>
+                    </div>
+
+                    <!-- Comments Section -->
+                    <section class="comments-section mt-5 pt-4 border-top">
+                        <h3 class="mb-4">Comments (<span id="commentCount">0</span>)</h3>
+
+                        <!-- Comment Form -->
+                        <div class="card mb-4">
+                            <div class="card-body">
+                                <h5 class="card-title">Leave a Comment</h5>
+                                <form id="commentForm">
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" id="commentName" placeholder="Your Name" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" id="commentEmail" placeholder="Your Email" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <textarea class="form-control" id="commentText" rows="4" placeholder="Your comment..." required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="bi bi-send"></i> Post Comment
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Comments List -->
+                        <div id="commentsList">
+                            <!-- Comments will be added here dynamically -->
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="col-lg-4">
+                    <!-- Author Card -->
+                    <div class="card mb-4 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="avatar mx-auto mb-3" style="width: 80px; height: 80px; font-size: 2rem;">JD</div>
+                            <h5 class="card-title">John Doe</h5>
+                            <p class="text-muted">Web Developer & Tech Writer</p>
+                            <p class="small">Passionate about creating beautiful and functional web experiences.</p>
+                            <button class="btn btn-primary btn-sm w-100" id="followAuthorBtn">
+                                <i class="bi bi-person-plus"></i> Follow
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="card mb-4 bg-primary text-white shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="bi bi-envelope-heart"></i> Newsletter</h5>
+                            <p class="small">Subscribe to get our latest articles delivered to your inbox.</p>
+                            <form id="sidebarNewsletterForm">
+                                <div class="mb-2">
+                                    <input type="email" class="form-control" placeholder="Your email" required>
+                                </div>
+                                <button type="submit" class="btn btn-light w-100">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Related Posts -->
+                    <div class="card mb-4 shadow-sm">
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">Related Posts</h5>
+                        </div>
+                        <div class="list-group list-group-flush">
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <small class="text-muted">JavaScript</small>
+                                <div class="fw-semibold">Modern JavaScript ES6+ Features</div>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <small class="text-muted">CSS</small>
+                                <div class="fw-semibold">CSS Grid vs Flexbox</div>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <small class="text-muted">React</small>
+                                <div class="fw-semibold">Building React Components</div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Popular Tags -->
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">Popular Tags</h5>
+                        </div>
+                        <div class="card-body">
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">JavaScript</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">React</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">CSS</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">Bootstrap</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">Node.js</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">Python</a>
+                            <a href="#" class="badge bg-light text-dark me-1 mb-2">Web Dev</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </article>
+
+    <!-- REPLACE THE FOOTER SECTION IN ALL YOUR PAGES WITH THIS -->
+
+<!-- Footer with Fixed Colors -->
+<footer class="footer-gradient text-white py-5 mt-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <h5 class="fw-bold mb-3 d-flex align-items-center text-white">
+                    <i class="bi bi-journal-richtext me-2"></i>TechBlog
+                </h5>
+                <p class="text-white mb-3">Your go-to source for web development tutorials, programming tips, and tech insights.</p>
+                <div class="d-flex gap-2">
+                    <span class="badge bg-light text-dark">500+ Articles</span>
+                    <span class="badge bg-light text-dark">50K+ Readers</span>
+                </div>
+            </div>
+            
+            <div class="col-md-2 col-6">
+                <h5 class="fw-bold mb-3 text-white">Explore</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="../index.html" class="footer-link text-white text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="../index.html#posts" class="footer-link text-white text-decoration-none">Blog Posts</a></li>
+                    <li class="mb-2"><a href="about.html" class="footer-link text-white text-decoration-none">About Us</a></li>
+                    <li class="mb-2"><a href="contact.html" class="footer-link text-white text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 col-6">
+                <h5 class="fw-bold mb-3 text-white">Categories</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="footer-link text-white text-decoration-none">Web Dev</a></li>
+                    <li class="mb-2"><a href="#" class="footer-link text-white text-decoration-none">JavaScript</a></li>
+                    <li class="mb-2"><a href="#" class="footer-link text-white text-decoration-none">CSS</a></li>
+                    <li class="mb-2"><a href="#" class="footer-link text-white text-decoration-none">React</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3 text-white">Connect With Us</h5>
+                <div class="d-flex gap-3 mb-3 flex-wrap">
+                    <a href="#" class="social-icon text-white" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="Twitter">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+                <p class="mb-2 text-white">
+                    <i class="bi bi-envelope me-2"></i>
+                    <a href="mailto:contact@techblog.com" class="footer-link text-white text-decoration-none">contact@techblog.com</a>
+                </p>
+                <p class="mb-0 text-white">
+                    <i class="bi bi-telephone me-2"></i>
+                    <a href="tel:+1234567890" class="footer-link text-white text-decoration-none">+1 (234) 567-890</a>
+                </p>
+            </div>
+        </div>
+        
+        <hr class="my-4 bg-white opacity-25">
+        
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="mb-0 text-white">&copy; 2025 TechBlog. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="footer-link text-white text-decoration-none me-3">Privacy Policy</a>
+                <a href="#" class="footer-link text-white text-decoration-none me-3">Terms of Service</a>
+                <a href="#" class="footer-link text-white text-decoration-none">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Blog Post JS -->
+    <script src="../js/blog-post.js"></script>
+</body>
+</html>
